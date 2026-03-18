@@ -1,4 +1,5 @@
 package com.bn.Order.models;
+import com.bn.Order.enums.PedidoEnum;
 import jakarta.persistence.*;
 
 import java.math.BigDecimal;
@@ -16,7 +17,7 @@ public class PedidoModel {
     @Column(name = "ValorTotalPedido")
     BigDecimal valorTotal;
     @Column(name = "StatusPedido")
-    private String status;
+    private PedidoEnum status;
 
     public PedidoModel() {
     }
@@ -33,7 +34,7 @@ public class PedidoModel {
         return valorTotal;
     }
 
-    public String getStatus() {
+    public PedidoEnum getStatus() {
         return status;
     }
 
@@ -45,7 +46,7 @@ public class PedidoModel {
         this.valorTotal = valorTotal;
     }
 
-    public void setStatus(String status) {
+    public void setStatus(PedidoEnum status) {
         this.status = status;
     }
 }
