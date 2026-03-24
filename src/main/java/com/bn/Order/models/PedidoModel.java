@@ -11,11 +11,11 @@ public class PedidoModel {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    Long id;
+    private Long id;
     @Column(name = "DataPedido")
-    LocalDateTime data;
+    private LocalDateTime data;
     @Column(name = "ValorTotalPedido")
-    BigDecimal valorTotal;
+    private BigDecimal valorTotal;
     @Column(name = "StatusPedido")
     private PedidoEnum status;
 
